@@ -63,7 +63,10 @@ _figure 7_
 * Arduino IDE
 
 ### Test Procedure
+In order to test the functionality of the game, several tests were conducted. 
 
+#### Test 1: 
+The functionality of the touch screen was examined through the process of calibration. A calibration file was provided along with the UTFT Touch screen to check that all pixels and bits were functioning correctly. 
 
 ### Test Results
 Click on the picture to watch the video of Flappy Bird.
