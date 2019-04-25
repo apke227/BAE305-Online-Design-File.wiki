@@ -62,6 +62,7 @@ _figure 7_
 ### Test Equipment 
 * Arduino IDE
 * UTFT Touch Screen Calibration Arduino Code
+* Timer
 
 ### Test Procedure
 In order to test the functionality of the game, various tests were conducted. 
@@ -77,15 +78,20 @@ The gravitational effect of the bird was explored by testing various values for 
 _figure 8_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Calibration.jpg)
 
+The results of test 1 are displayed in figure 8. The calibration of the screen resulted in several different byte colors cascading across the screen. Each color byte was supposed to pass over each screen pixel over a certain period of time. The screen was calibrated incorrectly if certain colors left voids along any pixels. To correct this error, a separate debugger Arduino code could be run on the TFT screen to attepmpt to correct these pixel gaps. Once all gaps could display values between 0 and 255, the screen was calibrated. 
 
 _figure 9_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Test%202.png)
 
+The results of test 2 are displayed in figure 9. The variation of the gravitational effect of the bird was dependent on the alteration of bird velocity, which could be seen
+figure 3, the moving rate of pillars, which can be seen in figure 6, as well as time. As pillar velocity increased with the amount of successfully avoided obstacles completed, the value of imitated gravitational acceleration could not be directly derived and scaled from calculations. Experimental values were required. By using a mean bird velocity of 5, and a minimum pillar velocity, assuming most beginners would not be able to pass enough obstacles for the increase in velocity of the pillars to be significant, experiments were conducted to observe the time it took (in seconds) for the bird to hit the ground and cause the game to restart at various values of the variable "Falling Rate" in order to maximize the effects of gravity without distorting the image of the bird on the touch screen. 
 
+A fully functioning demonstration of the final product are shown below.
 
 Click on the picture to watch the video of Flappy Bird.
 ![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
 
 ### Discussion
+
 
 A competent engineer could build on this project by attaching a power source to the arduino. This idea was discussed within the group, however, the project timeline did not allow for the implementation of this idea. By adding a power source, the flappy bird game could be played anywhere without a laptop or outlet. This power source could be batteries or a rechargeable battery like those used in common devices, like phones. This would make the game even more portable and accessible than how it was initially designed, and therefore more desirable. Another modification that could be made is adding sound to the game. To add sound,  a small piezo speaker could be attached to the arduino with an additional circuit, and the code could also be modified to play a sound on command to reflect this addition. A sound effect that could be added is a flapping sound as the screen is touched to make the bird fly up. 
