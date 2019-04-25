@@ -33,7 +33,7 @@ _figure 2_
 7. Initialize communications with the touch screen and Arduino itself as shown in figure 3.
 
 _figure 3_
-![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%201.png)
+![]()
 
 8. Create a function to convert the .csv file of the bird into a bitmap to be displayed on the touch screen, and create blue rectangles directly above and below the bird to match the background by converting all other pixels directly above and below the bird to blue, as seen in figure 4.
 
