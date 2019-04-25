@@ -22,7 +22,7 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 * Arduino IDE
 
 ### Test Procedure
-
+![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file1.jpeg)
 
 ### Test Results
 Click on the picture to watch the video of Flappy Bird.
