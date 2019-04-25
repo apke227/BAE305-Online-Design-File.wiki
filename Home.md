@@ -66,9 +66,15 @@ _figure 7_
 In order to test the functionality of the game, several tests were conducted. 
 
 #### Test 1: 
-The functionality of the touch screen was examined through the process of calibration. A calibration file was provided along with the UTFT Touch screen to check that all pixels and bits were functioning correctly. 
+The functionality of the touch screen was examined through the process of calibration. A calibration file was provided along with the UTFT Touch screen to check that all pixels and bits were functioning correctly. This process consisted of downloading the calibration code to the Arduino board and checking the display for full range of color functionality. The calibration code displayed several different colored bytes to each pixel along the screen. Results of this calibration are shown in figure 8.
+
+
 
 ### Test Results
+_figure 8_
+![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Calibration.jpg)
+
+
 Click on the picture to watch the video of Flappy Bird.
 ![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
 
