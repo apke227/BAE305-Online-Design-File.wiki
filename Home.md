@@ -11,22 +11,43 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 * TFT LCD Shield v2.0
 * Arduino
 * Micro-USB Cable
+* UTFT Library for Arduino from Rinky Dink Electronics
+* URT Touch Library for Arduino from Rinky Dink Electronics
+* .jpg image of desired bird, converted to a .csv 
 
 ### Assembly Procedures
 1. Aquire the needed materials (figure 1)
 2. Place the shield over the Arduino so the pin numbers line up and then push into place 
 3. Place the touch screen over the shield and line it up with the pin numbers and again push into place
    - A final side view picture is displayed in figure 2
-4. Take the cable and plug it into to Arduino and then into the computer
+4. Plug the micro USB cable into to Arduino and then into the computer
+
+_figure 1_
+![3 parts](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file-2.jpeg)
+_figure 2_
+![side view](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file1.jpeg)
+
+5. Download the UTFT and URT touch libraries from Rinky Dink Electronics. These libraries allow for specific control of the TFT touch screen.
+6. Download the converted .jpg image of the desired bird
+6. Open Arduino and add the downloaded UTFT and UTRTouch libraries, the downloaded .csv file of the bird, as well as the Arduino sponsored EEPROM library to the script.
+7. Initialize communications with the touch screen and Arduino itself as shown in figure 3.
+
+__figure 3__
+![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%201.png)
+
+8. Create a function to convert the .csv file of the bird into a bitmap to be displayed on the touch screen, and create blue rectangles directly above and below the bird to match the background by converting all other pixels directly above and below the bird to blue, as seen in figure 4
+
+__figure 4__
+![](https://github.com/apke227/BAE305-Online-Design File/blob/master/Code%20Draw%20Bird.png)
+
+
+
+9. 
 
 ### Test Equipment 
 * Arduino IDE
 
 ### Test Procedure
-_figure 1_
-![3 parts](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file-2.jpeg)
-_figure 2_
-![side view](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file1.jpeg)
 
 
 ### Test Results
