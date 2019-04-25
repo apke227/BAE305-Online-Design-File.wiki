@@ -8,9 +8,9 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 ### Materials
 * Arduino Mega 2560
 * TFT_320QVT_9341 Touchscreen
-* TFT LCD Shield
+* TFT LCD Shield v2.0
 * Arduino
-* Miceo-USB Cable
+* Micro-USB Cable
 
 ### Assembly Procedures
 1. Aquire the needed materials (figure 1)
@@ -31,7 +31,7 @@ _figure 2_
 
 ### Test Results
 Click on the picture to watch the video of Flappy Bird.
-[![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
+![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
 
 ### Discussion
 
