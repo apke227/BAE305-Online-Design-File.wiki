@@ -11,8 +11,8 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 * TFT LCD Shield v2.0
 * Arduino
 * Micro-USB Cable
-* UTFT Library for Arduino from Rinky Dink Electronics
-* URT Touch Library for Arduino from Rinky Dink Electronics
+* UTFT Library for Arduino 
+* URT Touch Library for Arduino 
 * .jpg image of desired bird, converted to a .csv 
 
 ### Assembly Procedures
@@ -61,6 +61,7 @@ _figure 7_
  
 ### Test Equipment 
 * Arduino IDE
+* UTFT Touch Screen Calibration Arduino Code
 
 ### Test Procedure
 In order to test the functionality of the game, various tests were conducted. 
