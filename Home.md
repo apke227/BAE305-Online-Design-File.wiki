@@ -31,3 +31,5 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 
 ### Discussion
 
+A competent engineer could build on this project by attaching a power source to the arduino. We discussed this as a group but didn’t have enough time to implement this idea. By adding a power source the flappy bird game could be played anywhere without a laptop or outlet. This power source could be batteries or a rechargeable battery like one in your phone. This would make the game even more portable and accessible then it is now. Another modification that could be made is adding sound to the game. To add sound  a small speaker would be attached to the arduino and also code for sound. A sound effect that could be added is a flapping sound as the screen is touched to make the bird fly up. 
+
