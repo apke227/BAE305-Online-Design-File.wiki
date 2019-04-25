@@ -32,17 +32,17 @@ _figure 2_
 6. Open Arduino and add the downloaded UTFT and UTRTouch libraries, the downloaded .csv file of the bird, as well as the Arduino sponsored EEPROM library to the script.
 7. Initialize communications with the touch screen and Arduino itself as shown in figure 3.
 
-__figure 3__
+_figure 3_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%201.png)
 
 8. Create a function to convert the .csv file of the bird into a bitmap to be displayed on the touch screen, and create blue rectangles directly above and below the bird to match the background by converting all other pixels directly above and below the bird to blue, as seen in figure 4.
 
-__figure 4__
+_figure 4_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%20Draw%20Bird.png)
 
 9. Create a function to initiate the game, and color in both the pillars and the blue sky background, as seen in figure 5. This function utilizes commands synchronized with the UTFT screen library to control the red, blue, and green bits of the screen as well as pixel position to display text and color.
 
-__figure 5__
+_figure 5_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%20Background%20and%20Pillars.png)
 
 10. Utilize the UTR library, in combination with Boolean logic, to control the touch aspect of the touch screen, which can be seen in figure 6. 
@@ -50,12 +50,12 @@ __figure 5__
 12. Use the EEPROM library to keep track of, and increase score as the bird moves through the pillars, which can be seen in figure 6.
 13. Use data collected from steps 10-12 to incrementally increase the speed of the bird bitmap after successfully completing every 5 pillars, as seen in figure 6.
 
-__figure 6__
+_figure 6_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%20Main.png)
 
 14. Utilize commands from all three libraries to create a game over function that restarts the game after the bird hits an obstruction. Clear the screen by setting the red, green, and blue bytes to black, and the font byte colors to white. Display the words "Game Over" in the center of the screen, and initialize a two second long countdown until the initiating loop resets. This can be seen in figure 7.
 
-__figure 7__
+_figure 7_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%20Game%20Over.png)
 
  
