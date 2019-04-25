@@ -26,7 +26,7 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 
 ### Test Results
 Click on the picture to watch the video of Flappy Bird.
-[![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
+[![side view](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
 
 ### Discussion
 
