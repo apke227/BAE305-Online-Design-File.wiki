@@ -7,18 +7,22 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 
 
 ### Materials
-
+* Arduino Mega 2560
+* TFT_320QVT_9341 Touchscreen
+* TFT LCD Shield
+* Arduino
+* Miceo-USB Cable
 
 ### Assembly Procedures
 
 
 
-### Test Equipment
-* Fluke 87V Digital Multimeter 
+
+### Test Equipment 
+* Arduino IDE
 
 ### Test Procedure
 
-#### Part 1: 
 
 
 ### Test Results
