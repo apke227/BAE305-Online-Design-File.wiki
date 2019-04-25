@@ -63,16 +63,23 @@ _figure 7_
 * Arduino IDE
 
 ### Test Procedure
-In order to test the functionality of the game, several tests were conducted. 
+In order to test the functionality of the game, various tests were conducted. 
 
 #### Test 1: 
 The functionality of the touch screen was examined through the process of calibration. A calibration file was provided along with the UTFT Touch screen to check that all pixels and bits were functioning correctly. This process consisted of downloading the calibration code to the Arduino board and checking the display for full range of color functionality. The calibration code displayed several different colored bytes to each pixel along the screen. Results of this calibration are shown in figure 8.
 
+#### Test 2:
+The gravitational effect of the bird was explored by testing various values for the falling rate and the response time of the bird to fall from its position in the middle of the screen, to the ground, and cause the game to reset. The integer value of the falling rate was compared to the time, in seconds, it took for the screen to respond and restart. Results are shown in figure 9. 
 
 
 ### Test Results
 _figure 8_
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Calibration.jpg)
+
+
+_figure 9_
+![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Test%202.png)
+
 
 
 Click on the picture to watch the video of Flappy Bird.
