@@ -38,7 +38,7 @@ __figure 3__
 8. Create a function to convert the .csv file of the bird into a bitmap to be displayed on the touch screen, and create blue rectangles directly above and below the bird to match the background by converting all other pixels directly above and below the bird to blue, as seen in figure 4
 
 __figure 4__
-![](https://github.com/apke227/BAE305-Online-Design File/blob/master/Code%20Draw%20Bird.png)
+![](https://github.com/apke227/BAE305-Online-Design- File/blob/master/ Code%20Draw%20Bird.png)
 
 
 
