@@ -35,14 +35,17 @@ _figure 2_
 __figure 3__
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%201.png)
 
-8. Create a function to convert the .csv file of the bird into a bitmap to be displayed on the touch screen, and create blue rectangles directly above and below the bird to match the background by converting all other pixels directly above and below the bird to blue, as seen in figure 4
+8. Create a function to convert the .csv file of the bird into a bitmap to be displayed on the touch screen, and create blue rectangles directly above and below the bird to match the background by converting all other pixels directly above and below the bird to blue, as seen in figure 4.
 
 __figure 4__
 ![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%20Draw%20Bird.png)
 
 
 
-9. 
+9. Create a function to initiate the game, and color in both the pillars and the blue sky background, as seen in figure 5.
+
+__figure 5__
+![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/Code%20Background%20and%20Pillars.png)
 
 ### Test Equipment 
 * Arduino IDE
