@@ -13,17 +13,21 @@ The purpose of this project was to use engineering methods to demonstrate an inn
 * Miceo-USB Cable
 
 ### Assembly Procedures
-1. Aquire the needed materials
-2. Place the shield over the Arduino so the pin numbers line up and then push into place
+1. Aquire the needed materials (figure 1)
+2. Place the shield over the Arduino so the pin numbers line up and then push into place 
 3. Place the touch screen over the shield and line it up with the pin numbers and again push into place
+   - A final side view picture is displayed in figure 2
 4. Take the cable and plug it into to Arduino and then into the computer
 
 ### Test Equipment 
 * Arduino IDE
 
 ### Test Procedure
+_figure 1_
+![3 parts](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file-2.jpeg)
+_figure 2_
 ![side view](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file1.jpeg)
-![](https://github.com/apke227/BAE305-Online-Design-File/blob/master/file-2.jpeg)
+
 
 ### Test Results
 Click on the picture to watch the video of Flappy Bird.
