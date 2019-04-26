@@ -94,10 +94,10 @@ The results of test 3 were unsuccessful. Attempting to change the .jpg of the bi
 A fully functioning demonstration of the final product are shown below.
 
 Click on the picture to watch the video of Flappy Bird.
-![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
+[![](http://img.youtube.com/vi/uzfRr4QSvyc/0.jpg)](http://www.youtube.com/watch?v=uzfRr4QSvyc "Flappy Bird")
 
 ### Discussion
-The capabilities of the system include responding when the screen is tapped, moving the bitmap file of the bird across the screen,a changing of the the velocity of the pillars with the successful completion of avoiding 5 obstacles, a customize able  pillar and background color, the ability to change the gravitational falling rate of the bird, the ability to change the velocity of the bird and pillars, as well as the ability to keep track of score and store the highest score internally. 
+The capabilities of the system include responding when the screen is tapped, moving the bitmap file of the bird across the screen, a changing of the the velocity of the pillars with the successful completion of avoiding 5 obstacles, a customize able  pillar and background color, the ability to change the gravitational falling rate of the bird, the ability to change the velocity of the bird and pillars, as well as the ability to keep track of score and store the highest score internally. 
 
 This design can function while connected via micro USB to any power source as long as the last version of the game code is uploaded onto the Arduino board. The power source can be a computer, wall charger, portable charger, or anything with a USB connection.
 
@@ -106,6 +106,5 @@ This design does not function 100% as intended. The lack of bird customization i
 The major limitations of this project was the lack of customization of the bird, the requirement of the Micro USB for functionality, as well as the unpredictability of Arduino. Several trial runs of the code after slight modifications resulted in an inability to compile, or a string output error previously not present. As a result, the entire program had to be restarted and the COM port forgotten and re selected. Tge unpredictability of Arduino could be considered a major drawback when looking to make updates or modifications to the code. 
 
 A minor limitation of the system is a small error in the EEPROM Library that keeps track of and stores the highest score in the Arduino system. The high score does not reset after a new one is schieved, it is displaying the maximum possible score rather than the maximum score achieved.
-
 
 A competent engineer could build on this project by attaching a power source to the Arduino. This idea was discussed within the group, however, the project timeline did not allow for the implementation of this idea. By adding a power source, the flappy bird game could be played anywhere without a laptop or outlet. This power source could be batteries or a rechargeable battery like those used in common devices, like phones. This would make the game even more portable and accessible than how it was initially designed, and therefore more desirable. Another modification that could be made is adding sound to the game. To add sound,  a small piezo speaker could be attached to the Arduino with an additional circuit, and the code could also be modified to play a sound on command to reflect this addition. A sound effect that could be added is a flapping sound as the screen is touched to make the bird fly up. 
